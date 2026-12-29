@@ -4,6 +4,8 @@
 
 *72 customizable 3D-printable models that really move. Change sizes and colours, pull them apart, then download print-ready files. Thai and English.*
 
+**เปิดเว็บ: https://playprint-tau.vercel.app**
+
 ![หน้าแรก](docs/home.jpg)
 ![แยกชิ้นกล่องเฟือง](docs/pull-apart.jpg)
 
