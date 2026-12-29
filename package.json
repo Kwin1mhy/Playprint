@@ -1,0 +1,21 @@
+{
+  "name": "playprint",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "72 customizable 3D-printable models that really move, in Thai and English",
+  "author": "Kwin1mhy",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "thumbs": "node scripts/build.mjs --thumbs",
+    "test": "test/run.sh -q && node test/files.mjs && node test/all.mjs && node test/lang.mjs"
+  },
+  "dependencies": {
+    "manifold-3d": "^3.5.5",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.1"
+  }
+}

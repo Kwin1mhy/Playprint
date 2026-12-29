@@ -1,0 +1,13 @@
+import mascot from './mascot.js';
+import boxes from './boxes.js';
+import gears from './gears.js';
+import machines from './machines.js';
+import claw from './claw.js';
+import fidget from './fidget.js';
+import toys from './toys.js';
+import vehicles from './vehicles.js';
+import dolls from './dolls.js';
+import animals from './animals.js';
+import park from './park.js';
+export const CATS = [{ id: 'boxes', models: boxes }, { id: 'gears', models: gears }, { id: 'machines', models: machines }, { id: 'park', models: park }, { id: 'claw', models: claw }, { id: 'fidget', models: fidget }, { id: 'toys', models: toys }, { id: 'vehicles', models: vehicles }, { id: 'dolls', models: dolls }, { id: 'animals', models: [mascot[0], animals[0], mascot[1], ...animals.slice(1)] }];
+export const MODELS = CATS.flatMap(c => c.models.map(m => Object.assign(m, { cat: c.id })));

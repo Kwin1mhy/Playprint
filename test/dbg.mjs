@@ -1,0 +1,6 @@
+import Module from 'manifold-3d'; import { initKernel, buildModel } from '../src/core/kernel.js'; import { MODELS } from '../src/models/index.js';
+const w = await Module(); w.setup(); initKernel(w); const [id, a = '0', kv = '{}'] = process.argv.slice(2);
+const d = MODELS.find(m => m.id === id), { parts } = buildModel(d, { ...Object.fromEntries(d.params.map(p => [p.k, p.d])), ...JSON.parse(kv) });
+const bb = b => b.min.map((x, i) => x.toFixed(1) + '..' + b.max[i].toFixed(1)).join('  ');
+for (const p of parts) { console.log(p.name, bb(p.solid.transform(p.inst[0](+a).a).boundingBox())); const c = p.solid.decompose(); if (c.length > 1) c.forEach(q => console.log('   comp', q.volume().toFixed(2), bb(q.boundingBox()))); }
+for (let i = 0; i < parts.length; i++) for (let j = i + 1; j < parts.length; j++) for (const [x, f] of parts[i].inst.entries()) for (const [y, g] of parts[j].inst.entries()) { const q = parts[i].solid.transform(f(+a).a).intersect(parts[j].solid.transform(g(+a).a)); if (q.volume() > .4) { console.log(parts[i].name, x, '×', parts[j].name, y, q.volume().toFixed(1)); q.decompose().slice(0, 4).forEach(k => console.log('    ', k.volume().toFixed(2), bb(k.boundingBox()))); } }

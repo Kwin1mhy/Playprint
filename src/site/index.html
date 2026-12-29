@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>PlayPrint โมเดล 3D ปรับเองได้</title>
+<meta name="description" content="72 customizable 3D-printable models that really move. Change sizes, settings and filament colours, then download 3MF or STL. Thai and English.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anuphan:wght@400;500;600&family=Mitr:wght@500;600&display=swap">
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="home">
+  <header class="hero">
+    <nav class="top"><a class="logo" href="#home">PlayPrint</a><a class="navl" href="#how" data-en="How to print">วิธีปริ้น</a><div class="lang" role="group" aria-label="ภาษา Language"><button data-l="th" lang="th" aria-pressed="true">ไทย</button><button data-l="en" lang="en" aria-pressed="false">English</button></div></nav>
+    <div class="hero-in">
+      <div class="hero-t">
+        <h1 data-en="Pick a toy, make it yours, then print it"><span class="nb">เลือกของเล่น</span> <span class="nb">ปรับเป็นของตัวเอง</span> <span class="nb">แล้วปริ้นได้เลย</span></h1>
+        <p data-en="72 models that really move. Change the colour and size of every part, then get print-ready files with nothing missing, down to the last gear">โมเดล 72 แบบที่ขยับได้จริง เปลี่ยนสีและขนาดได้ทุกชิ้น ได้ไฟล์<span class="nb">พร้อมปริ้น</span><span class="nb">ครบทุกส่วน</span> รวมฟันเฟืองทุกตัว</p>
+        <div class="row"><a class="btn dark" href="#catalog" data-en="Choose a model">เลือกโมเดล</a><a class="btn line" href="#claw-machine" data-en="Customize this claw machine">ปรับตู้คีบเครื่องนี้</a></div>
+      </div>
+      <div class="hero-v" id="hero-v"><p class="wait" data-en="Building the claw machine">กำลังประกอบตู้คีบ</p></div>
+    </div>
+  </header>
+  <div class="find" id="catalog"><div class="find-in"><label class="sr" for="q" data-en="Search models">ค้นหาโมเดล</label><input id="q" type="search" placeholder="ค้นหา เช่น เฟือง แมว กล่อง" data-en-ph="Search: gear, cat, box" autocomplete="off"><div class="chips" id="chips"></div></div></div>
+  <main id="cats"></main>
+  <section class="how" id="how">
+    <div class="how-in"><h2 data-en="Get your first print right">ปริ้นครั้งแรกให้สำเร็จ</h2>
+    <ol>
+      <li><h3 data-en="Start with the test piece">เริ่มจากชิ้นทดสอบ</h3><p data-en="Every printer comes out a little tighter or looser. Print the test piece first, then set the clearance here to match the hole that turns smoothly">เครื่องแต่ละเครื่องพิมพ์หลวมแน่นไม่เท่ากัน โหลดชิ้นทดสอบไปพิมพ์ก่อน แล้วตั้งระยะเผื่อในเว็บตามรูที่หมุนลื่นพอดี</p><button class="btn dark" id="coupon">โหลดชิ้นทดสอบ</button></li>
+      <li><h3 data-en="Use everyday settings">ใช้ค่าพิมพ์ธรรมดา</h3><p data-en="PLA, 0.4 mm nozzle, 0.2 mm layers, 3 walls, 15 to 20% infill. Each part is already turned the right way down">เส้น PLA หัวฉีด 0.4 มม. ชั้นละ 0.2 มม. ผนัง 3 เส้น ไส้ใน 15 ถึง 20% ชิ้นถูกหันด้านที่ควรพิมพ์ลงฐานไว้ให้แล้ว</p></li>
+      <li><h3 data-en="Check the labels before printing">ดูป้ายก่อนกดพิมพ์</h3><p data-en="The parts list shows which pieces need supports and which need glue. Everything else presses together">รายการชิ้นส่วนบอกว่าชิ้นไหนต้องเปิดซัพพอร์ต ชิ้นไหนต้องใช้กาว ส่วนที่เหลือกดสวมเข้าหากันได้เลย</p></li>
+    </ol></div>
+  </section>
+  <footer><div class="foot-in"><b class="logo">PlayPrint</b><p data-en="A computer has checked that no parts collide while moving, but not every model has been printed for real yet. Always try a small piece first">ทุกโมเดลตรวจด้วยคอมพิวเตอร์แล้วว่าชิ้นส่วนไม่ชนกันขณะเคลื่อนไหว แต่ยังไม่ได้พิมพ์จริงครบทุกแบบ พิมพ์ชิ้นเล็กลองก่อนเสมอ</p><p data-en="Small parts are not suitable for children under 3">ชิ้นส่วนเล็กไม่เหมาะกับเด็กต่ำกว่า 3 ขวบ</p></div></footer>
+</div>
+<div id="shop" hidden>
+  <header class="bar"><a class="back" href="#catalog" id="back" data-en="Back">กลับ</a><h1 id="s-name"></h1><a class="nx" id="prev" href="#" data-en="Previous">ก่อนหน้า</a><a class="nx" id="next" href="#" data-en="Next">ถัดไป</a><div class="lang" role="group" aria-label="ภาษา Language"><button data-l="th" lang="th" aria-pressed="true">ไทย</button><button data-l="en" lang="en" aria-pressed="false">English</button></div></header>
+  <div class="work">
+    <section class="stage" id="stage" aria-label="ภาพโมเดล 3 มิติ" data-en-label="3D model view">
+      <div class="view" id="view"></div>
+      <div class="modes" role="group" aria-label="มุมมอง" data-en-label="View"><button data-m="live" aria-pressed="true" data-en="Assembled">ประกอบแล้ว</button><button data-m="ex" aria-pressed="false" data-en="Pull apart">แยกชิ้น</button><button data-m="bed" aria-pressed="false" data-en="On the bed">บนฐานปริ้น</button></div>
+      <p class="size" id="s-size"></p>
+      <div class="picked" id="picked" hidden></div>
+      <div class="busy" id="busy" hidden><!--FOX--><span data-en="Building">กำลังขึ้นรูป</span></div>
+      <div class="dock" id="dock">
+        <button id="play" class="play" aria-label="เล่นหรือหยุด" data-en-label="Play or pause"></button>
+        <label class="scrub"><span id="m-label"></span><input id="scrub" type="range" min="0" max="1000" value="0"></label>
+        <label class="ex"><span data-en="Pull apart">แยกชิ้น</span><input id="explode" type="range" min="0" max="100" value="0"></label>
+        <button id="speed" class="mini" aria-label="ความเร็ว" data-en-label="Speed">1x</button><button id="recam" class="mini" data-en="Reset view">จัดกล้อง</button>
+      </div>
+      <div class="dock" id="plates" hidden></div>
+    </section>
+    <aside class="panel">
+      <p class="desc" id="s-desc"></p>
+      <div class="tabs" role="tablist"><button role="tab" data-t="adj" data-en="Adjust">ปรับแต่ง</button><button role="tab" data-t="col" data-en="Colour">สี</button><button role="tab" data-t="part" data-en="Parts">ชิ้นส่วน</button><button role="tab" data-t="get" data-en="Download">ดาวน์โหลด</button></div>
+      <div class="pane" id="pane"></div>
+      <nav class="step"><a id="prev2" href="#"></a><a id="next2" href="#"></a></nav>
+      <div class="cta"><button class="btn go" id="go" data-en="Download print files">โหลดไฟล์พร้อมปริ้น</button><p id="go-note" role="status"></p></div>
+    </aside>
+  </div>
+</div>
+<script id="wasm" type="application/octet-stream">/*WASM*/</script>
+<script type="module">/*JS*/</script>
+</body>
+</html>
